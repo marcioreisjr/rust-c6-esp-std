@@ -1,0 +1,32 @@
+# IDE
+/.vscode
+/.idea
+*.swp
+*.swo
+
+# Build artifacts
+/.embuild
+/target
+/build
+/dist
+
+# Rust
+/Cargo.lock
+**/*.rs.bk
+
+# ESP-IDF
+/sdkconfig
+/sdkconfig.old
+/partition-table
+/bootloader
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
